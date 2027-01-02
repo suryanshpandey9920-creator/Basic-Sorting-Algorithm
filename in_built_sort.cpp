@@ -17,12 +17,18 @@ int main() {
 
     cout << "Before sorting array : ";
     printArr(arr, n);
+    
+    cout << "array sorted from 2nd to 5th index : ";
+    sort(arr+2, arr+5);
+    printArr(arr, n);
+
     // Applying the sorting algo
     sort(arr, arr+n);
 
     // printing the array
     cout << "After sorting array : ";
     printArr(arr, n);
+
 
     return 0;
 }
